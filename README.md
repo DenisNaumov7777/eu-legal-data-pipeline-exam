@@ -111,6 +111,5 @@ The implementation prioritizes **clarity, correctness, and extensibility**, refl
 
 *This repository represents a production-minded approach to legal data engineering, built on a solid foundation of applied Python, SQL, and systems knowledge.*
 
-```
 
 
